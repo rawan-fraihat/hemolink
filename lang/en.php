@@ -1,0 +1,133 @@
+<?php
+
+$lang = [
+
+"login"=>"Login",
+"login_title"=>"HemoLink — Login",
+"welcome_back"=>"Welcome back",
+"login_subtitle"=>"Enter your HemoLink account details.",
+"sign_in"=>"Sign in",
+"keep_signed_in"=>"Keep me signed in",
+"forgot_password"=>"Forgot password?",
+"trouble_signing_in"=>"Trouble signing in?",
+"login_error"=>"Invalid username or password.",
+"username"=>"Username",
+"password"=>"Password",
+"logout"=>"Logout",
+"signup"=>"Signup",
+"create new account"=>"Create new account",
+"admin_dashboard"=>"Admin Dashboard",
+"staff_dashboard"=>"Staff Dashboard",
+"donor_dashboard"=>"Donor Dashboard",
+"hospital_dashboard"=>"Hospital Dashboard",
+
+"all_users"=>"All Users",
+"role"=>"Role",
+
+"system_statistics"=>"System Statistics",
+"total_donors"=>"Total Donors",
+"total_units"=>"Total Blood Units",
+"total_requests"=>"Total Blood Requests",
+
+"welcome"=>"Welcome",
+"notifications"=>"Notifications",
+"message"=>"Message",
+"type"=>"Type",
+"date"=>"Date",
+
+"add_unit"=>"Add Blood Unit",
+"emergency"=>"Emergency Notification",
+"available_units"=>"Available Blood Units",
+"search_donor"=>"Search Donor",
+
+"create_request"=>"Create Blood Request",
+"compatible_units"=>"Compatible Blood Units",
+"blood_stock"=>"Blood Stock Counter",
+
+"no_donor_profile"=>"No donor profile found",
+
+"signup_title"=>"HemoLink — Create account",
+"signup_heading"=>"Create your account",
+"signup_subtitle"=>"Join HemoLink as a donor and help save lives.",
+"full_name"=>"Full name",
+"confirm_password"=>"Confirm password",
+"blood_type"=>"Blood type",
+"select_blood_type"=>"Select blood type",
+"create_account"=>"Create account",
+"signup_error_taken"=>"That username is already taken.",
+"signup_error_mismatch"=>"Passwords do not match.",
+"signup_error_invalid"=>"Please fill in all fields correctly.",
+"signup_error_db"=>"Registration could not be completed. Please try again later.",
+"registration_success"=>"Account created successfully. You can sign in now."
+,
+"staff_subtitle"=>"Manage blood units, emergency alerts, and donor matching.",
+"language_label"=>"Language",
+"add_unit_desc"=>"Register a new donated unit from a donor profile.",
+"emergency_desc"=>"Send urgent notifications directly to a donor.",
+"send_notification"=>"Send Notification",
+"available_units_table"=>"Available Blood Units",
+"donation_date"=>"Donation Date",
+"search_donor_desc"=>"Filter donors by blood type for urgent matches.",
+"filter"=>"Filter",
+"reset"=>"Reset",
+"id"=>"ID",
+"name"=>"Name",
+"phone"=>"Phone",
+"none_found"=>"No records found.",
+"status_success_unit"=>"Blood unit added successfully.",
+"status_success_emergency"=>"Emergency notification sent successfully.",
+"status_error"=>"Operation failed. Please check your inputs and try again.",
+"status_invalid_type"=>"Selected blood type is invalid.",
+"donor_id" => "Donor ID",
+"id" => "ID",
+"name" => "Name",
+"phone" => "Phone",
+"donation_date" => "Donation Date",
+"send_notification" => "Send Notification",
+"filter" => "Filter",
+"reset" => "Reset",
+"none_found" => "No data found",
+"staff_subtitle" => "Manage blood units and donors",
+"language_label" => "Language",
+"add_unit_desc" => "Add a new blood unit to the system",
+"emergency_desc" => "Send emergency notification to donor",
+"search_donor_desc" => "Search donors by blood type",
+"available_units_table" => "Available Blood Units",
+"unit_id" => "Unit ID",
+"hospital_subtitle"=>"Create blood requests and monitor compatible blood inventory.",
+"create_request_desc"=>"Submit a request with blood type and required quantity.",
+"compatible_units_desc"=>"Filter available units by blood type for faster matching.",
+"all_types"=>"All blood types",
+"status_success_request"=>"Blood request created successfully.",
+"status_invalid_request"=>"Please provide a valid blood type and quantity.",
+"quantity" => "Quantity",
+"admin_subtitle"=>"Monitor users and track system-wide blood network activity.",
+"admin_total_users"=>"Total Users",
+"users_overview_desc"=>"View registered users and their assigned roles.",
+"status_new_donor" =>
+"This donor is donating for the first time. Their information is not registered yet.",
+'status_not_compatible' =>'Blood types are not compatible',
+'status_blood_mismatch'=> 'Blood type does not match donor information',
+'status_not_eligible' =>'This donor is currently not eligible to donate',
+'health_screening' => 'Health Screening',
+
+'taking_medication' => 'Taking Medication',
+
+'recent_surgery' => 'Recent Surgery',
+
+'hepatitis' => 'Hepatitis',
+
+'heart_disease' => 'Heart Disease',
+
+'blood_disease' => 'Blood Disease',
+
+'diabetes' => 'Diabetes',
+
+'recent_tattoo' => 'Recent Tattoo',
+
+'pregnant' => 'Pregnant',
+
+'breastfeeding' => 'Breastfeeding',
+];
+
+?>

@@ -1,0 +1,280 @@
+/* ===== DASHBOARD STYLE ===== */
+body{
+    background:#f5f7fb;
+}
+
+/* wrapper */
+.dashboard-wrapper{
+    margin-top:120px;
+    display:flex;
+    justify-content:center;
+}
+
+body.staff-page .dashboard-wrapper{
+    margin-top:24px;
+}
+
+body.staff-page{
+    background-image:url("../imgs/dashboard-pattern.svg");
+    background-size:560px auto;
+    background-repeat:repeat;
+    background-attachment:fixed;
+}
+
+/* card */
+.dashboard-card{
+    width:80%;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.dashboard-hero{
+    margin-bottom:16px;
+    border-radius:14px;
+    overflow:hidden;
+    border:1px solid #f2d0da;
+    box-shadow:0 12px 26px rgba(15,23,42,0.08);
+    background:#fff;
+}
+
+.dashboard-hero__img{
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+/* titles */
+.dashboard-card h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.dashboard-card h2{
+    margin-top:20px;
+    margin-bottom:10px;
+}
+
+/* tables */
+.dashboard-card table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.dashboard-card th{
+    background:#fb2c36;
+    color:white;
+}
+
+.dashboard-card td{
+    padding:10px;
+    border-bottom:1px solid #eee;
+}
+
+/* forms */
+.dashboard-card input,
+.dashboard-card select{
+    width:100%;
+}
+
+/* RTL — dir is set on <html> in dashboard pages */
+html[dir="rtl"] body{
+    direction:rtl;
+    text-align:right;
+}
+
+/* Keep decorative hero SVG in LTR so asymmetric art is not flipped or laid out oddly */
+html[dir="rtl"] .dashboard-hero{
+    direction:ltr;
+    unicode-bidi:isolate;
+}
+
+/* Repeating page background: use a stable physical anchor so the pattern does not shift in RTL */
+html[dir="rtl"] body.staff-page{
+    background-position:0 0;
+}
+
+/* Shared dashboard enhancements */
+.staff-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:18px;
+    flex-wrap:wrap;
+    margin-bottom:18px;
+}
+
+.staff-header h1{
+    text-align:start;
+    margin:0 0 8px;
+}
+
+.staff-header p{
+    margin:0;
+    color:#6b7280;
+}
+
+.staff-lang-switch{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-size:14px;
+}
+
+.staff-lang-switch a{
+    text-decoration:none;
+    color:#8e0000;
+    font-weight:700;
+}
+
+.staff-lang-switch a:hover{
+    text-decoration:underline;
+}
+
+.staff-status{
+    padding:12px 14px;
+    border-radius:10px;
+    margin:12px 0 18px;
+    font-weight:600;
+}
+
+.staff-status.is-success{
+    background:#ecfdf3;
+    border:1px solid #abefc6;
+    color:#027a48;
+}
+
+.staff-status.is-error{
+    background:#fef3f2;
+    border:1px solid #fecdca;
+    color:#b42318;
+}
+
+.staff-grid{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:16px;
+    margin-bottom:16px;
+}
+
+.staff-panel{
+    border:1px solid #e5e7eb;
+    border-radius:12px;
+    padding:16px;
+    background:#fff;
+    margin-bottom:16px;
+}
+
+.staff-panel p{
+    margin:0 0 12px;
+    color:#6b7280;
+}
+
+.staff-form,
+.staff-filter-form{
+    display:grid;
+    gap:8px;
+}
+
+.staff-form label,
+.staff-filter-form label{
+    font-weight:700;
+    color:#374151;
+}
+
+.staff-form input,
+.staff-form select,
+.staff-filter-form input,
+.staff-filter-form select{
+    width:100%;
+    padding:10px;
+    border:1px solid #d1d5db;
+    border-radius:8px;
+    margin-bottom:8px;
+}
+
+.staff-form button,
+.staff-filter-form button,
+.staff-logout-form button{
+    width:auto;
+    justify-self:start;
+    min-width:170px;
+    padding:10px 16px;
+}
+
+.table-wrap{
+    overflow:auto;
+}
+
+.table-wrap table{
+    min-width:620px;
+}
+
+.btn-reset{
+    display:inline-block;
+    text-decoration:none;
+    background:#eef2ff;
+    color:#3730a3;
+    border-radius:8px;
+    padding:8px 12px;
+    font-weight:700;
+}
+
+.staff-logout-form{
+    margin-top:16px;
+}
+
+.admin-stats-grid{
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:12px;
+    margin-top:8px;
+}
+
+.admin-stat-item{
+    border:1px solid #e5e7eb;
+    border-radius:10px;
+    padding:12px;
+    background:#fff7f8;
+}
+
+.admin-stat-label{
+    display:block;
+    color:#6b7280;
+    font-size:13px;
+    margin-bottom:4px;
+}
+
+.admin-stat-value{
+    display:block;
+    color:#8e0000;
+    font-size:1.4rem;
+    line-height:1.2;
+}
+
+@media (max-width:900px){
+    .dashboard-hero{
+        margin-bottom:12px;
+    }
+
+    .dashboard-card{
+        width:94%;
+        padding:18px;
+    }
+
+    .staff-grid{
+        grid-template-columns:1fr;
+    }
+
+    .admin-stats-grid{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+
+    .staff-form button,
+    .staff-filter-form button,
+    .staff-logout-form button{
+        width:100%;
+        justify-self:stretch;
+    }
+}

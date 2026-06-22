@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 640" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="g-fluid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="55%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#be123c"/>
+    </linearGradient>
+    <linearGradient id="g-bag" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#fce7f3" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="g-drop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fda4af"/>
+      <stop offset="100%" stop-color="#e11d48"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <!-- floating drops -->
+  <path fill="url(#g-drop)" opacity="0.85" filter="url(#soft-shadow)" d="M92 120c0-28 24-52 38-72 14 20 38 44 38 72a38 38 0 1 1-76 0z"/>
+  <path fill="url(#g-drop)" opacity="0.55" d="M380 96c0-18 16-34 24-46 8 12 24 28 24 46a24 24 0 1 1-48 0z"/>
+  <path fill="#f43f5e" opacity="0.35" d="M48 420c0-14 12-26 19-36 7 10 19 22 19 36a19 19 0 1 1-38 0z"/>
+  <!-- blood bag -->
+  <g filter="url(#soft-shadow)">
+    <path fill="url(#g-bag)" stroke="#fda4af" stroke-width="2" d="M196 88h128l8 24v12h-16v360c0 22-18 40-40 40H244c-22 0-40-18-40-40V124h-16v-12l8-24z"/>
+    <path fill="#fecdd3" d="M228 100h64v20h-64v-20z"/>
+    <!-- fluid level -->
+    <path fill="url(#g-fluid)" d="M216 200c0-8 6-14 14-14h60c8 0 14 6 14 14v254c0 18-14 32-32 32h-24c-18 0-32-14-32-32V200z"/>
+    <path fill="#ffffff" fill-opacity="0.25" d="M220 218c18-6 38-6 56 0 10 3 16 12 14 22l-4 20c-2 8-10 14-18 14h-40c-8 0-16-6-18-14l-4-20c-2-10 4-19 14-22z"/>
+    <!-- label area -->
+    <rect x="236" y="268" width="48" height="36" rx="6" fill="#fff" fill-opacity="0.65"/>
+    <path stroke="#e11d48" stroke-width="2.5" stroke-linecap="round" d="M248 286h24M248 294h16"/>
+  </g>
+  <!-- donation / pulse motif -->
+  <path stroke="#be123c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.45" d="M72 340h28l16-40 24 80 20-100 18 60h40"/>
+  <circle cx="400" cy="380" r="36" fill="#fff" fill-opacity="0.5" stroke="#fda4af" stroke-width="2"/>
+  <path fill="#e11d48" opacity="0.8" d="M400 362c8 10 22 24 22 36a22 22 0 1 1-44 0c0-12 14-26 22-36z"/>
+</svg>
